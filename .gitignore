@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Debug captures
+debug_captures/
+
+# Dataset (large images — store separately)
+dataset/
+
+# Trained model artifacts (regenerate via train.py)
+model/*.pkl
+model/*.npz
