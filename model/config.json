@@ -1,0 +1,7 @@
+{
+  "use_cnn": false,
+  "n_features": 68,
+  "cv_accuracy": 0.9205882352941177,
+  "cv_std": 0.05269550843284977,
+  "latency_ms_per_image": 155.23748467950261
+}
